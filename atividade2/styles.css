@@ -1,0 +1,208 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+    background:#f5f5f5;
+}
+
+header{
+    background:#8B0000;
+    color:white;
+    padding:20px 50px;
+
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+nav{
+    display:flex;
+    gap:25px;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    font-weight:bold;
+}
+
+nav a:hover{
+    color:#FFD700;
+}
+
+.banner{
+    height:400px;
+    background:url("https://picsum.photos/1200/600?restaurant") center/cover;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    text-align:center;
+    color:white;
+}
+
+.banner-texto{
+    background:rgba(0,0,0,.6);
+    padding:35px;
+    border-radius:10px;
+}
+
+.banner h2{
+    font-size:40px;
+    margin-bottom:15px;
+}
+
+.banner p{
+    margin-bottom:20px;
+}
+
+.banner button{
+    padding:12px 25px;
+    border:none;
+    background:#FFD700;
+    font-weight:bold;
+    cursor:pointer;
+    border-radius:5px;
+}
+
+.pratos{
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    gap:25px;
+    padding:40px;
+}
+
+.card{
+    background:white;
+    border-radius:10px;
+    overflow:hidden;
+    box-shadow:0 5px 10px rgba(0,0,0,.15);
+    transition:.3s;
+}
+
+.card:hover{
+    transform:translateY(-8px);
+}
+
+.card img{
+    width:100%;
+    height:220px;
+    object-fit:cover;
+}
+
+.card h3{
+    margin:15px;
+}
+
+.card p{
+    margin:0 15px;
+    color:#666;
+}
+
+.card span{
+    display:block;
+    margin:20px 15px;
+    color:#8B0000;
+    font-size:20px;
+    font-weight:bold;
+}
+
+.contato{
+    background:white;
+    text-align:center;
+    padding:50px;
+}
+
+.contato h2{
+    margin-bottom:20px;
+}
+
+.contato p{
+    margin:10px 0;
+}
+
+.contato button{
+    margin-top:20px;
+    padding:15px 35px;
+    border:none;
+    background:#8B0000;
+    color:white;
+    cursor:pointer;
+    border-radius:5px;
+}
+
+footer{
+    background:#222;
+    color:white;
+    text-align:center;
+    padding:20px;
+}
+
+/* TABLET */
+
+@media(max-width:768px){
+
+header{
+    flex-direction:column;
+    gap:20px;
+    padding:20px;
+}
+
+.banner h2{
+    font-size:30px;
+}
+
+.pratos{
+    grid-template-columns:repeat(2,1fr);
+    padding:20px;
+    gap:15px;
+}
+
+body{
+    font-size:15px;
+}
+
+}
+
+/* CELULAR */
+
+@media(max-width:480px){
+
+nav{
+    flex-direction:column;
+    width:100%;
+    text-align:center;
+}
+
+.pratos{
+    grid-template-columns:1fr;
+}
+
+.banner{
+    height:300px;
+}
+
+.banner h2{
+    font-size:24px;
+}
+
+.banner p{
+    font-size:15px;
+}
+
+.card img{
+    height:200px;
+}
+
+button{
+    width:100%;
+}
+
+.contato button{
+    width:100%;
+}
+
+}
